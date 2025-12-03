@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "multer": "^2.0.2",
+    "node-pty": "^1.0.0",
+    "paiza-io": "^0.2.3"
+  }
+}
